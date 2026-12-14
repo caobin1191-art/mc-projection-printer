@@ -1,0 +1,13 @@
+# internal / personal — never publish
+docs/
+build/tools/
+build/obfuscation-map.tsv
+build/classes/
+build/classes-mod/
+build/remapped-classes/
+build/mc-srg-1.12.2.jar
+*.class
+*.jar
+*.log
+*.jsonl
+.DS_Store
